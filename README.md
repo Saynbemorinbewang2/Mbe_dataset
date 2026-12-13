@@ -69,14 +69,7 @@ Voir `CITATION.cff`. Citation suggérée :
 
 > DJEDOU MISSA, D. & SAYNBE, M. R. (2026). *Sécurité alimentaire et exploitation minière artisanale, arrondissement de Mbé, Cameroun* [Jeu de données]. GitHub. [DOI à compléter]
 
-## 🔗 Obtenir un DOI citable (Zenodo)
 
-GitHub héberge et partage le dépôt, mais ne délivre pas de DOI. Pour rendre le jeu de données **durablement citable** :
-
-1. Créez un compte sur [zenodo.org](https://zenodo.org) et connectez-le à votre compte GitHub.
-2. Dans Zenodo, activez ce dépôt (bascule « On »).
-3. Sur GitHub, créez une *release* (ex. `v1.0`).
-4. Zenodo génère automatiquement un **DOI** pour cette version ; reportez-le dans ce README et dans `CITATION.cff`.
 
 ## 📄 Licence
 
