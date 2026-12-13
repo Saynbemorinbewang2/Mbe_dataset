@@ -1,0 +1,486 @@
+ID_menage,Village,Statut_village,SCA,SCA_classe,HDDS,rCSI,LCS,taille_menage,sexe_cm,instruction_cm,repas_jour
+MEN_001,Wack,Non-minier,25.5,Limite,4,0.0,Aucune,12.0,M,Ecole primaire complète,3.0
+MEN_002,Wack,Non-minier,23.0,Limite,5,3.0,Aucune,4.0,F,Ecole primaire complète,2.0
+MEN_003,Wack,Non-minier,29.5,Limite,4,2.0,Aucune,4.0,F,Ecole primaire complète,3.0
+MEN_004,Wack,Non-minier,25.0,Limite,5,2.0,Aucune,10.0,M,Ecole primaire incomplète,2.0
+MEN_005,Wack,Non-minier,39.5,Acceptable,7,0.0,Aucune,28.0,M,Secondaire (Lycée ou collège),2.0
+MEN_006,Wack,Non-minier,41.5,Acceptable,5,2.0,Aucune,15.0,M,Secondaire (Lycée ou collège),3.0
+MEN_007,Wack,Non-minier,27.5,Limite,5,0.0,Aucune,9.0,M,Secondaire (Lycée ou collège),3.0
+MEN_008,Wack,Non-minier,23.0,Limite,1,22.0,Stress,4.0,F,Ecole primaire incomplète,2.0
+MEN_009,Wack,Non-minier,25.0,Limite,3,5.0,Urgence,8.0,M,Ecole primaire incomplète,2.0
+MEN_010,Wack,Non-minier,32.5,Limite,3,6.0,Stress,5.0,F,Secondaire (Lycée ou collège),2.0
+MEN_011,Wack,Non-minier,32.5,Limite,4,0.0,Aucune,5.0,M,Secondaire (Lycée ou collège),2.0
+MEN_012,Wack,Non-minier,10.0,Pauvre,0,18.0,Crise,11.0,M,Ecole primaire incomplète,1.0
+MEN_013,Sassa Mbersi,Non-minier,51.0,Acceptable,4,10.0,Stress,4.0,M,Ecole primaire incomplète,3.0
+MEN_014,Sassa Mbersi,Non-minier,37.0,Acceptable,5,5.0,Aucune,11.0,M,Secondaire (Lycée ou collège),2.0
+MEN_015,Sassa Mbersi,Non-minier,41.0,Acceptable,5,3.0,Stress,6.0,M,Secondaire (Lycée ou collège),3.0
+MEN_016,Sassa Mbersi,Non-minier,45.5,Acceptable,6,8.0,Aucune,2.0,F,Non alphabétisé,3.0
+MEN_017,Sassa Mbersi,Non-minier,60.0,Acceptable,6,2.0,Aucune,8.0,M,Secondaire (Lycée ou collège),3.0
+MEN_018,Sassa Mbersi,Non-minier,54.5,Acceptable,6,5.0,Aucune,2.0,M,Ecole primaire complète,3.0
+MEN_019,Sassa Mbersi,Non-minier,45.0,Acceptable,6,2.0,Aucune,8.0,M,Ecole primaire complète,3.0
+MEN_020,Sassa Mbersi,Non-minier,52.5,Acceptable,6,4.0,Aucune,2.0,M,Ecole primaire complète,3.0
+MEN_021,Sassa Mbersi,Non-minier,56.0,Acceptable,6,6.0,Crise,5.0,M,Alphabétisé en langue local,3.0
+MEN_022,Sassa Mbersi,Non-minier,60.0,Acceptable,6,1.0,Aucune,9.0,M,Ecole primaire incomplète,3.0
+MEN_023,Sassa Mbersi,Non-minier,42.0,Acceptable,6,4.0,Aucune,8.0,M,Secondaire (Lycée ou collège),3.0
+MEN_024,Sassa Mbersi,Non-minier,50.5,Acceptable,3,2.0,Aucune,1.0,M,Non alphabétisé,3.0
+MEN_025,Sassa Mbersi,Non-minier,41.5,Acceptable,6,3.0,Aucune,3.0,M,Non alphabétisé,3.0
+MEN_026,Sassa Mbersi,Non-minier,49.0,Acceptable,6,3.0,Aucune,5.0,M,Non alphabétisé,3.0
+MEN_027,Sassa Mbersi,Non-minier,60.0,Acceptable,6,1.0,Aucune,3.0,F,Peut lire et écrire,3.0
+MEN_028,Sassa Mbersi,Non-minier,60.0,Acceptable,6,1.0,Aucune,3.0,M,Secondaire (Lycée ou collège),3.0
+MEN_029,Sassa Mbersi,Non-minier,60.0,Acceptable,6,3.0,Aucune,3.0,M,Non alphabétisé,3.0
+MEN_030,Sassa Mbersi,Non-minier,52.5,Acceptable,5,6.0,Stress,3.0,M,Ecole primaire complète,3.0
+MEN_031,Sassa Mbersi,Non-minier,53.5,Acceptable,6,2.0,Stress,5.0,M,Non alphabétisé,3.0
+MEN_032,Sassa Mbersi,Non-minier,51.0,Acceptable,6,4.0,Aucune,5.0,M,Non alphabétisé,3.0
+MEN_033,Sassa Mbersi,Non-minier,44.5,Acceptable,7,5.0,Aucune,1.0,M,Non alphabétisé,2.0
+MEN_034,Sassa Mbersi,Non-minier,60.0,Acceptable,6,4.0,Aucune,10.0,M,Alphabétisé en langue local,3.0
+MEN_035,Sassa Mbersi,Non-minier,65.0,Acceptable,5,4.0,Aucune,7.0,M,Alphabétisé en langue local,3.0
+MEN_036,Sassa Mbersi,Non-minier,65.0,Acceptable,7,1.0,Aucune,1.0,M,Alphabétisé en langue local,3.0
+MEN_037,Sassa Mbersi,Non-minier,50.5,Acceptable,4,6.0,Aucune,6.0,M,Non alphabétisé,3.0
+MEN_038,Sassa Mbersi,Non-minier,70.0,Acceptable,7,1.0,Aucune,4.0,M,Non alphabétisé,3.0
+MEN_039,Sassa Mbersi,Non-minier,71.0,Acceptable,7,0.0,Aucune,1.0,M,Non alphabétisé,3.0
+MEN_040,Sassa Mbersi,Non-minier,51.0,Acceptable,6,2.0,Aucune,1.0,M,Non alphabétisé,3.0
+MEN_041,Sassa Mbersi,Non-minier,52.5,Acceptable,7,2.0,Stress,7.0,M,Non alphabétisé,3.0
+MEN_042,Wack,Non-minier,18.0,Pauvre,2,30.0,Aucune,1.0,M,Non alphabétisé,2.0
+MEN_043,Wack,Non-minier,32.0,Limite,4,6.0,Aucune,11.0,M,Secondaire (Lycée ou collège),3.0
+MEN_044,Wack,Non-minier,24.0,Limite,4,2.0,Aucune,10.0,M,Secondaire (Lycée ou collège),2.0
+MEN_045,Wack,Non-minier,32.5,Limite,4,0.0,Aucune,14.0,M,Secondaire (Lycée ou collège),2.0
+MEN_046,Wack,Non-minier,29.0,Limite,3,5.0,Aucune,3.0,F,Ecole primaire complète,3.0
+MEN_047,Wack,Non-minier,18.5,Pauvre,2,1.0,Aucune,6.0,M,Ecole primaire incomplète,1.0
+MEN_048,Wack,Non-minier,52.0,Acceptable,6,14.0,Urgence,8.0,F,Secondaire (Lycée ou collège),5.0
+MEN_049,Wack,Non-minier,36.0,Acceptable,6,8.0,Urgence,5.0,F,Secondaire (Lycée ou collège),5.0
+MEN_050,Wack,Non-minier,50.0,Acceptable,8,13.0,Urgence,9.0,M,Secondaire (Lycée ou collège),5.0
+MEN_051,Wack,Non-minier,35.5,Acceptable,6,18.0,Crise,7.0,F,Secondaire (Lycée ou collège),6.0
+MEN_052,Wack,Non-minier,37.5,Acceptable,7,21.0,Urgence,5.0,M,Secondaire (Lycée ou collège),6.0
+MEN_053,Wack,Non-minier,42.0,Acceptable,2,2.0,Aucune,10.0,F,Secondaire (Lycée ou collège),2.0
+MEN_054,Wack,Non-minier,40.5,Acceptable,4,22.0,Urgence,7.0,M,Ecole primaire complète,2.0
+MEN_055,Wack,Non-minier,49.5,Acceptable,4,2.0,Aucune,3.0,F,Ecole primaire complète,2.0
+MEN_056,Wack,Non-minier,33.0,Limite,3,2.0,Aucune,4.0,F,Non alphabétisé,2.0
+MEN_057,Wack,Non-minier,64.0,Acceptable,4,0.0,Aucune,2.0,M,Secondaire (Lycée ou collège),2.0
+MEN_058,Wack,Non-minier,69.0,Acceptable,3,2.0,Aucune,3.0,F,Secondaire (Lycée ou collège),2.0
+MEN_059,Wack,Non-minier,63.0,Acceptable,4,1.0,Aucune,8.0,F,Ecole primaire complète,2.0
+MEN_060,Wack,Non-minier,37.5,Acceptable,7,6.0,Aucune,8.0,M,Secondaire (Lycée ou collège),6.0
+MEN_061,Wack,Non-minier,43.5,Acceptable,4,5.0,Aucune,4.0,M,Ecole primaire incomplète,3.0
+MEN_062,Wack,Non-minier,40.0,Acceptable,3,0.0,Aucune,9.0,M,Non alphabétisé,2.0
+MEN_063,Wack,Non-minier,53.0,Acceptable,3,4.0,Aucune,10.0,F,Ecole primaire incomplète,2.0
+MEN_064,Wack,Non-minier,48.0,Acceptable,2,0.0,Aucune,17.0,M,Ecole primaire complète,2.0
+MEN_065,Wack,Non-minier,33.0,Limite,3,2.0,Aucune,7.0,F,Ecole primaire complète,2.0
+MEN_066,Wack,Non-minier,49.0,Acceptable,4,5.0,Aucune,1.0,M,Non alphabétisé,3.0
+MEN_067,Wack,Non-minier,37.0,Acceptable,4,0.0,Aucune,5.0,F,Secondaire (Lycée ou collège),2.0
+MEN_068,Wack,Non-minier,53.5,Acceptable,2,0.0,Aucune,10.0,M,Secondaire (Lycée ou collège),3.0
+MEN_069,Wack,Non-minier,33.0,Limite,3,26.0,Aucune,3.0,M,Ecole primaire incomplète,2.0
+MEN_070,Wack,Non-minier,33.0,Limite,2,3.0,Aucune,6.0,F,Ecole primaire incomplète,2.0
+MEN_071,Wack,Non-minier,44.0,Acceptable,4,6.0,Stress,6.0,M,Secondaire (Lycée ou collège),3.0
+MEN_072,Wack,Non-minier,25.0,Limite,3,16.0,Aucune,2.0,M,Ecole primaire complète,2.0
+MEN_073,Wack,Non-minier,45.0,Acceptable,7,0.0,Aucune,8.0,M,Secondaire (Lycée ou collège),3.0
+MEN_074,Wack,Non-minier,26.0,Limite,2,2.0,Aucune,1.0,F,Ecole primaire incomplète,3.0
+MEN_075,Wack,Non-minier,31.0,Limite,3,4.0,Aucune,11.0,M,Ecole primaire complète,2.0
+MEN_076,Wack,Non-minier,40.0,Acceptable,4,0.0,Aucune,8.0,M,Ecole primaire complète,3.0
+MEN_077,Wack,Non-minier,36.0,Acceptable,3,3.0,Aucune,8.0,M,Ecole primaire complète,2.0
+MEN_078,Wack,Non-minier,35.0,Limite,4,5.0,Aucune,3.0,F,Ecole primaire incomplète,2.0
+MEN_079,Wack,Non-minier,43.0,Acceptable,6,3.0,Aucune,1.0,F,Non alphabétisé,2.0
+MEN_080,Wack,Non-minier,43.0,Acceptable,3,12.0,Aucune,8.0,F,Non alphabétisé,1.0
+MEN_081,Wack,Non-minier,20.5,Pauvre,4,12.0,Aucune,3.0,M,Secondaire (Lycée ou collège),2.0
+MEN_082,Wack,Non-minier,35.0,Limite,3,10.0,Aucune,9.0,M,Ecole primaire incomplète,2.0
+MEN_083,Wack,Non-minier,35.0,Limite,2,12.0,Aucune,5.0,M,Ecole primaire complète,3.0
+MEN_084,Wack,Non-minier,33.0,Limite,3,13.0,Aucune,7.0,F,Secondaire (Lycée ou collège),2.0
+MEN_085,Wack,Non-minier,41.0,Acceptable,4,8.0,Aucune,3.0,M,Ecole primaire complète,2.0
+MEN_086,Wack,Non-minier,36.5,Acceptable,3,13.0,Crise,8.0,M,Secondaire (Lycée ou collège),2.0
+MEN_087,Wack,Non-minier,32.5,Limite,4,1.0,Aucune,5.0,M,Ecole primaire complète,2.0
+MEN_088,Wack,Non-minier,39.0,Acceptable,2,9.0,Aucune,7.0,F,Ecole primaire complète,2.0
+MEN_089,Wack,Non-minier,31.0,Limite,3,0.0,Aucune,7.0,M,Secondaire (Lycée ou collège),2.0
+MEN_090,Wack,Non-minier,43.5,Acceptable,4,0.0,Aucune,12.0,M,Secondaire (Lycée ou collège),3.0
+MEN_091,Wack,Non-minier,24.0,Limite,3,6.0,Aucune,6.0,M,Ecole primaire complète,2.0
+MEN_092,Wack,Non-minier,22.5,Limite,2,8.0,Aucune,17.0,F,Non alphabétisé,2.0
+MEN_093,Wack,Non-minier,60.0,Acceptable,5,0.0,Aucune,1.0,F,Secondaire (Lycée ou collège),2.0
+MEN_094,Wack,Non-minier,27.0,Limite,3,7.0,Aucune,4.0,F,Secondaire (Lycée ou collège),1.0
+MEN_095,Wack,Non-minier,29.0,Limite,3,12.0,Aucune,9.0,F,Non alphabétisé,2.0
+MEN_096,Wack,Non-minier,17.0,Pauvre,3,10.0,Aucune,6.0,F,Secondaire (Lycée ou collège),2.0
+MEN_097,Wack,Non-minier,25.5,Limite,5,2.0,Stress,7.0,M,Non alphabétisé,2.0
+MEN_098,Wack,Non-minier,36.0,Acceptable,3,10.0,Aucune,6.0,F,Secondaire (Lycée ou collège),2.0
+MEN_099,Wack,Non-minier,33.5,Limite,3,3.0,Stress,3.0,F,Secondaire (Lycée ou collège),2.0
+MEN_100,Wack,Non-minier,35.0,Limite,3,13.0,Aucune,8.0,F,Non alphabétisé,3.0
+MEN_101,Wack,Non-minier,17.0,Pauvre,4,8.0,Stress,4.0,F,Ecole primaire complète,3.0
+MEN_102,Wack,Non-minier,28.5,Limite,3,14.0,Stress,7.0,F,Secondaire (Lycée ou collège),2.0
+MEN_103,Wack,Non-minier,63.0,Acceptable,3,16.0,Urgence,7.0,M,Secondaire (Lycée ou collège),2.0
+MEN_104,Wack,Non-minier,40.5,Acceptable,4,10.0,Crise,4.0,M,Secondaire (Lycée ou collège),3.0
+MEN_105,Wack,Non-minier,27.0,Limite,3,5.0,Aucune,7.0,F,Ecole primaire incomplète,2.0
+MEN_106,Wack,Non-minier,39.5,Acceptable,4,1.0,Aucune,11.0,F,Secondaire (Lycée ou collège),3.0
+MEN_107,Wack,Non-minier,47.0,Acceptable,5,0.0,Aucune,7.0,M,Secondaire (Lycée ou collège),3.0
+MEN_108,Wack,Non-minier,42.0,Acceptable,2,3.0,Aucune,7.0,M,Secondaire (Lycée ou collège),1.0
+MEN_109,Wack,Non-minier,33.0,Limite,3,9.0,Aucune,5.0,F,Ecole primaire incomplète,2.0
+MEN_110,Wack,Non-minier,36.5,Acceptable,4,1.0,Aucune,1.0,F,Ecole primaire complète,3.0
+MEN_111,Wack,Non-minier,40.0,Acceptable,4,0.0,Aucune,8.0,M,Non alphabétisé,2.0
+MEN_112,Wack,Non-minier,39.0,Acceptable,4,6.0,Aucune,7.0,F,Ecole primaire incomplète,2.0
+MEN_113,Wack,Non-minier,32.0,Limite,3,2.0,Aucune,9.0,M,Non alphabétisé,2.0
+MEN_114,Nguessek Tat,Minier,53.0,Acceptable,8,6.0,Aucune,5.0,M,Non alphabétisé,3.0
+MEN_115,Nguessek Tat,Minier,69.0,Acceptable,6,4.0,Aucune,6.0,F,Non alphabétisé,4.0
+MEN_116,Nguessek Tat,Minier,26.0,Limite,6,6.0,Aucune,5.0,M,Non alphabétisé,2.0
+MEN_117,Nguessek Tat,Minier,29.0,Limite,8,16.0,Aucune,5.0,M,Non alphabétisé,2.0
+MEN_118,Nguessek Tat,Minier,29.0,Limite,6,0.0,Aucune,8.0,M,Secondaire (Lycée ou collège),2.0
+MEN_119,Nguessek Tat,Minier,57.0,Acceptable,8,2.0,Aucune,3.0,F,Peut lire et écrire,5.0
+MEN_120,Nguessek Tat,Minier,42.0,Acceptable,3,31.0,Aucune,10.0,M,Peut lire et écrire,2.0
+MEN_121,Nguessek Tat,Minier,31.0,Limite,2,23.0,Crise,6.0,M,Ecole primaire incomplète,3.0
+MEN_122,Nguessek Tat,Minier,28.0,Limite,5,8.0,Urgence,3.0,M,Peut lire et écrire,2.0
+MEN_123,Nguessek Tat,Minier,34.0,Limite,5,2.0,Aucune,1.0,F,Non alphabétisé,3.0
+MEN_124,Sassa Mbersi,Non-minier,36.0,Acceptable,6,3.0,Aucune,10.0,M,Non alphabétisé,3.0
+MEN_125,Sassa Mbersi,Non-minier,46.0,Acceptable,6,4.0,Aucune,7.0,M,Secondaire (Lycée ou collège),3.0
+MEN_126,Sassa Mbersi,Non-minier,36.0,Acceptable,5,2.0,Aucune,10.0,M,Non alphabétisé,3.0
+MEN_127,Sassa Mbersi,Non-minier,59.5,Acceptable,7,3.0,Aucune,2.0,F,Non alphabétisé,3.0
+MEN_128,Sassa Mbersi,Non-minier,44.5,Acceptable,6,2.0,Aucune,5.0,M,Non alphabétisé,3.0
+MEN_129,Sassa Mbersi,Non-minier,64.5,Acceptable,7,0.0,Aucune,4.0,M,Non alphabétisé,3.0
+MEN_130,Sassa Mbersi,Non-minier,38.0,Acceptable,5,6.0,Aucune,3.0,F,Non alphabétisé,3.0
+MEN_131,Sassa Mbersi,Non-minier,62.0,Acceptable,7,1.0,Aucune,6.0,M,Alphabétisé en langue local,3.0
+MEN_132,Sassa Mbersi,Non-minier,45.5,Acceptable,6,2.0,Aucune,12.0,M,Secondaire (Lycée ou collège),3.0
+MEN_133,Sassa Mbersi,Non-minier,40.5,Acceptable,6,1.0,Aucune,6.0,M,Non alphabétisé,3.0
+MEN_134,Sassa Mbersi,Non-minier,53.0,Acceptable,6,0.0,Aucune,1.0,M,Ecole primaire incomplète,3.0
+MEN_135,Sassa Mbersi,Non-minier,52.5,Acceptable,6,3.0,Aucune,7.0,M,Ecole primaire incomplète,3.0
+MEN_136,Sassa Mbersi,Non-minier,48.5,Acceptable,6,2.0,Stress,3.0,F,Ecole primaire complète,3.0
+MEN_137,Sassa Mbersi,Non-minier,41.5,Acceptable,6,3.0,Aucune,1.0,M,Alphabétisé en langue local,2.0
+MEN_138,Sassa Mbersi,Non-minier,45.5,Acceptable,4,10.0,Stress,1.0,M,Secondaire (Lycée ou collège),2.0
+MEN_139,Sassa Mbersi,Non-minier,55.0,Acceptable,6,0.0,Aucune,8.0,M,Ecole primaire incomplète,3.0
+MEN_140,Nguessek Tat,Minier,44.0,Acceptable,5,0.0,Aucune,4.0,M,Peut lire et écrire,4.0
+MEN_141,Nguessek Tat,Minier,56.5,Acceptable,6,0.0,Aucune,4.0,M,Secondaire (Lycée ou collège),3.0
+MEN_142,Nguessek Tat,Minier,63.5,Acceptable,7,3.0,Aucune,3.0,M,Peut lire et écrire,4.0
+MEN_143,Nguessek Tat,Minier,61.0,Acceptable,5,0.0,Aucune,14.0,M,Secondaire (Lycée ou collège),5.0
+MEN_144,Nguessek Tat,Minier,43.0,Acceptable,3,5.0,Aucune,9.0,F,Non alphabétisé,4.0
+MEN_145,Nguessek Tat,Minier,39.0,Acceptable,5,6.0,Aucune,14.0,M,Alphabétisé en langue local,1.0
+MEN_146,Nguessek Tat,Minier,57.0,Acceptable,4,16.0,Aucune,10.0,M,Secondaire (Lycée ou collège),2.0
+MEN_147,Nguessek Tat,Minier,10.5,Pauvre,5,8.0,Aucune,6.0,M,Ecole religieuse,2.0
+MEN_148,Nguessek Tat,Minier,96.0,Acceptable,8,9.0,Aucune,20.0,M,Alphabétisé en langue local,3.0
+MEN_149,Nguessek Tat,Minier,96.0,Acceptable,8,3.0,Aucune,14.0,M,Non alphabétisé,5.0
+MEN_150,Nguessek Tat,Minier,88.0,Acceptable,8,3.0,Aucune,20.0,M,Supérieur (université),4.0
+MEN_151,Nguessek Tat,Minier,71.5,Acceptable,8,2.0,Aucune,8.0,M,Peut lire et écrire,3.0
+MEN_152,Nguessek Tat,Minier,89.5,Acceptable,8,2.0,Aucune,6.0,F,Peut lire et écrire,3.0
+MEN_153,Sassa Mbersi,Non-minier,54.0,Acceptable,8,20.0,Aucune,3.0,F,Secondaire (Lycée ou collège),2.0
+MEN_154,Sassa Mbersi,Non-minier,66.5,Acceptable,8,20.0,Aucune,7.0,F,Secondaire (Lycée ou collège),2.0
+MEN_155,Sassa Mbersi,Non-minier,52.5,Acceptable,7,19.0,Aucune,3.0,F,Secondaire (Lycée ou collège),2.0
+MEN_156,Sassa Mbersi,Non-minier,52.0,Acceptable,7,24.0,Aucune,10.0,M,Ecole primaire complète,3.0
+MEN_157,Sassa Mbersi,Non-minier,29.0,Limite,6,2.0,Stress,1.0,M,Non alphabétisé,2.0
+MEN_158,Sassa Mbersi,Non-minier,51.0,Acceptable,5,3.0,Stress,7.0,M,Non alphabétisé,3.0
+MEN_159,Sassa Mbersi,Non-minier,50.5,Acceptable,6,4.0,Stress,5.0,M,Non alphabétisé,3.0
+MEN_160,Sassa Mbersi,Non-minier,54.5,Acceptable,6,2.0,Stress,10.0,M,Peut lire et écrire,3.0
+MEN_161,Sassa Mbersi,Non-minier,54.5,Acceptable,5,3.0,Aucune,5.0,M,Non alphabétisé,3.0
+MEN_162,Sassa Mbersi,Non-minier,52.0,Acceptable,6,2.0,Aucune,3.0,F,Non alphabétisé,3.0
+MEN_163,Sassa Mbersi,Non-minier,56.5,Acceptable,6,3.0,Stress,7.0,M,Secondaire (Lycée ou collège),3.0
+MEN_164,Sassa Mbersi,Non-minier,39.0,Acceptable,6,4.0,Stress,6.0,M,Ecole primaire complète,3.0
+MEN_165,Sassa Mbersi,Non-minier,37.5,Acceptable,6,3.0,Stress,5.0,F,Non alphabétisé,3.0
+MEN_166,Sassa Mbersi,Non-minier,49.5,Acceptable,6,4.0,Aucune,5.0,M,Ecole primaire complète,3.0
+MEN_167,Sassa Mbersi,Non-minier,32.0,Limite,6,4.0,Stress,4.0,M,Ecole primaire complète,3.0
+MEN_168,Ngaouyanga,Minier,32.5,Limite,4,33.0,Urgence,12.0,M,Peut lire et écrire,2.0
+MEN_169,Ngaouyanga,Minier,41.5,Acceptable,4,10.0,Urgence,2.0,M,Peut lire et écrire,2.0
+MEN_170,Ngaouyanga,Minier,33.5,Limite,8,14.0,Crise,7.0,F,Peut lire et écrire,3.0
+MEN_171,Ngaouyanga,Minier,66.5,Acceptable,5,5.0,Crise,7.0,M,Secondaire (Lycée ou collège),3.0
+MEN_172,Ngaouyanga,Minier,49.0,Acceptable,4,1.0,Stress,8.0,M,Ecole primaire complète,3.0
+MEN_173,Ngaouyanga,Minier,82.5,Acceptable,7,0.0,Aucune,10.0,M,Peut lire et écrire,3.0
+MEN_174,Ngaouyanga,Minier,36.5,Acceptable,5,0.0,Aucune,4.0,M,Secondaire (Lycée ou collège),3.0
+MEN_175,Ngaouyanga,Minier,52.0,Acceptable,4,0.0,Aucune,10.0,M,Peut lire et écrire,3.0
+MEN_176,Ngaouyanga,Minier,19.0,Pauvre,3,11.0,Crise,5.0,F,Alphabétisé en langue local,2.0
+MEN_177,Ngaouyanga,Minier,22.5,Limite,5,16.0,Crise,8.0,M,Peut lire et écrire,3.0
+MEN_178,Ngaouyanga,Minier,25.0,Limite,6,29.0,Urgence,3.0,F,Peut lire et écrire,3.0
+MEN_179,Ngaouyanga,Minier,23.5,Limite,6,16.0,Crise,6.0,M,Peut lire et écrire,3.0
+MEN_180,Ngaouyanga,Minier,24.0,Limite,8,8.0,Urgence,9.0,M,Secondaire (Lycée ou collège),3.0
+MEN_181,Ngaouyanga,Minier,17.5,Pauvre,1,3.0,Aucune,10.0,F,Secondaire (Lycée ou collège),1.0
+MEN_182,Ngaouyanga,Minier,13.5,Pauvre,1,6.0,Aucune,2.0,M,Alphabétisé en langue local,1.0
+MEN_183,Nguessek Tat,Minier,23.0,Limite,6,3.0,Aucune,4.0,M,Secondaire (Lycée ou collège),2.0
+MEN_184,Nguessek Tat,Minier,64.0,Acceptable,5,2.0,Stress,4.0,M,Secondaire (Lycée ou collège),3.0
+MEN_185,Sassa Mbersi,Non-minier,55.5,Acceptable,6,2.0,Crise,2.0,F,Ecole primaire complète,3.0
+MEN_186,Sassa Mbersi,Non-minier,55.0,Acceptable,6,3.0,Aucune,8.0,M,Non alphabétisé,3.0
+MEN_187,Sassa Mbersi,Non-minier,62.0,Acceptable,6,2.0,Aucune,1.0,M,Secondaire (Lycée ou collège),3.0
+MEN_188,Sassa Mbersi,Non-minier,54.0,Acceptable,6,2.0,Aucune,4.0,M,Ecole primaire incomplète,3.0
+MEN_189,Sassa Mbersi,Non-minier,46.5,Acceptable,6,2.0,Aucune,4.0,M,Alphabétisé en langue local,3.0
+MEN_190,Sassa Mbersi,Non-minier,57.0,Acceptable,6,2.0,Aucune,4.0,F,Secondaire (Lycée ou collège),3.0
+MEN_191,Sassa Mbersi,Non-minier,34.5,Limite,5,1.0,Aucune,5.0,M,Ecole primaire incomplète,3.0
+MEN_192,Sassa Mbersi,Non-minier,60.5,Acceptable,6,0.0,Aucune,4.0,M,Alphabétisé en langue local,3.0
+MEN_193,Sassa Mbersi,Non-minier,47.5,Acceptable,5,3.0,Stress,12.0,M,Non alphabétisé,3.0
+MEN_194,Sassa Mbersi,Non-minier,38.0,Acceptable,6,4.0,Aucune,6.0,M,Ecole primaire incomplète,3.0
+MEN_195,Sassa Mbersi,Non-minier,45.0,Acceptable,6,2.0,Aucune,9.0,M,Ecole primaire incomplète,3.0
+MEN_196,Sassa Mbersi,Non-minier,41.5,Acceptable,6,2.0,Aucune,4.0,M,Secondaire (Lycée ou collège),3.0
+MEN_197,Sassa Mbersi,Non-minier,38.0,Acceptable,6,3.0,Aucune,5.0,M,Ecole primaire incomplète,3.0
+MEN_198,Sassa Mbersi,Non-minier,45.0,Acceptable,6,8.0,Stress,1.0,M,Non alphabétisé,3.0
+MEN_199,Sassa Mbersi,Non-minier,58.5,Acceptable,8,2.0,Stress,1.0,M,Alphabétisé en langue local,3.0
+MEN_200,Sassa Mbersi,Non-minier,53.5,Acceptable,7,2.0,Stress,7.0,M,Ecole primaire incomplète,3.0
+MEN_201,Sassa Mbersi,Non-minier,44.0,Acceptable,5,3.0,Aucune,6.0,M,Non alphabétisé,3.0
+MEN_202,Sassa Mbersi,Non-minier,48.5,Acceptable,7,23.0,Aucune,1.0,M,Ecole primaire incomplète,3.0
+MEN_203,Ngaouyanga,Minier,37.0,Acceptable,2,7.0,Stress,10.0,M,Alphabétisé en langue local,2.0
+MEN_204,Ngaouyanga,Minier,14.5,Pauvre,7,3.0,Aucune,8.0,F,Peut lire et écrire,2.0
+MEN_205,Ngaouyanga,Minier,24.0,Limite,2,6.0,Aucune,5.0,F,Peut lire et écrire,2.0
+MEN_206,Ngaouyanga,Minier,24.5,Limite,6,4.0,Aucune,5.0,M,Ecole primaire incomplète,2.0
+MEN_207,Ngaouyanga,Minier,12.0,Pauvre,1,0.0,Stress,7.0,M,Ecole primaire complète,2.0
+MEN_208,Ngaouyanga,Minier,10.0,Pauvre,5,0.0,Stress,6.0,M,Peut lire et écrire,1.0
+MEN_209,Ngaouyanga,Minier,10.0,Pauvre,1,0.0,Aucune,6.0,M,Peut lire et écrire,2.0
+MEN_210,Ngaouyanga,Minier,12.0,Pauvre,4,5.0,Urgence,6.0,M,Non alphabétisé,2.0
+MEN_211,Ngaouyanga,Minier,13.0,Pauvre,2,0.0,Aucune,4.0,F,Alphabétisé en langue local,2.0
+MEN_212,Ngaouyanga,Minier,6.5,Pauvre,0,5.0,Aucune,7.0,M,Peut lire et écrire,3.0
+MEN_213,Ngaouyanga,Minier,17.5,Pauvre,4,8.0,Aucune,9.0,M,Peut lire et écrire,2.0
+MEN_214,Nguessek Tat,Minier,35.0,Limite,4,0.0,Aucune,3.0,M,Secondaire (Lycée ou collège),2.0
+MEN_215,Nguessek Tat,Minier,85.0,Acceptable,7,16.0,Stress,16.0,M,Ecole primaire incomplète,3.0
+MEN_216,Nguessek Tat,Minier,59.5,Acceptable,5,3.0,Aucune,6.0,F,Peut lire et écrire,4.0
+MEN_217,Nguessek Tat,Minier,91.5,Acceptable,8,8.0,Aucune,1.0,M,Ecole primaire complète,3.0
+MEN_218,Ngaouyanga,Minier,50.5,Acceptable,5,0.0,Aucune,2.0,M,Ecole religieuse,3.0
+MEN_219,Ngaouyanga,Minier,31.0,Limite,2,2.0,Stress,6.0,M,Peut lire et écrire,2.0
+MEN_220,Ngaouyanga,Minier,48.0,Acceptable,5,0.0,Aucune,8.0,M,Ecole primaire complète,3.0
+MEN_221,Ngaouyanga,Minier,40.5,Acceptable,5,3.0,Stress,6.0,F,Non alphabétisé,2.0
+MEN_222,Ngaouyanga,Minier,72.0,Acceptable,7,0.0,Aucune,2.0,M,Secondaire (Lycée ou collège),3.0
+MEN_223,Ngaouyanga,Minier,82.0,Acceptable,7,0.0,Aucune,11.0,M,Peut lire et écrire,3.0
+MEN_224,Ngaouyanga,Minier,61.5,Acceptable,8,0.0,Aucune,4.0,M,Peut lire et écrire,3.0
+MEN_225,Ngaouyanga,Minier,61.5,Acceptable,6,2.0,Aucune,1.0,M,Secondaire (Lycée ou collège),2.0
+MEN_226,Ngaouyanga,Minier,47.5,Acceptable,6,1.0,Aucune,5.0,M,Ecole primaire complète,3.0
+MEN_227,Ngaouyanga,Minier,76.0,Acceptable,8,0.0,Aucune,9.0,M,Peut lire et écrire,3.0
+MEN_228,Ngaouyanga,Minier,81.0,Acceptable,7,0.0,Aucune,1.0,M,Supérieur (université),3.0
+MEN_229,Ngaouyanga,Minier,59.0,Acceptable,6,0.0,Aucune,6.0,M,Ecole primaire complète,3.0
+MEN_230,Ngaouyanga,Minier,76.5,Acceptable,7,0.0,Aucune,8.0,M,Peut lire et écrire,3.0
+MEN_231,Ngaouyanga,Minier,40.5,Acceptable,5,1.0,Stress,4.0,M,Peut lire et écrire,3.0
+MEN_232,Ngaouyanga,Minier,42.5,Acceptable,3,1.0,Aucune,5.0,M,Peut lire et écrire,3.0
+MEN_233,Ngaouyanga,Minier,50.0,Acceptable,7,4.0,Aucune,4.0,M,Ecole primaire complète,3.0
+MEN_234,Ngaouyanga,Minier,80.0,Acceptable,7,0.0,Aucune,11.0,M,Peut lire et écrire,3.0
+MEN_235,Ngaouyanga,Minier,62.5,Acceptable,6,1.0,Stress,7.0,M,Peut lire et écrire,3.0
+MEN_236,Ngaouyanga,Minier,34.0,Limite,3,2.0,Crise,4.0,M,Peut lire et écrire,2.0
+MEN_237,Ngaouyanga,Minier,67.5,Acceptable,6,0.0,Aucune,7.0,M,Secondaire (Lycée ou collège),3.0
+MEN_238,Nguessek Tat,Minier,61.0,Acceptable,7,6.0,Aucune,3.0,F,Non alphabétisé,2.0
+MEN_239,Nguessek Tat,Minier,52.5,Acceptable,5,0.0,Aucune,2.0,M,Peut lire et écrire,3.0
+MEN_240,Nguessek Tat,Minier,62.5,Acceptable,7,15.0,Aucune,7.0,M,Supérieur (université),2.0
+MEN_241,Nguessek Tat,Minier,54.0,Acceptable,8,4.0,Aucune,8.0,M,Ecole religieuse,2.0
+MEN_242,Nguessek Tat,Minier,55.0,Acceptable,5,0.0,Aucune,3.0,F,Peut lire et écrire,2.0
+MEN_243,Nguessek Tat,Minier,63.0,Acceptable,7,0.0,Aucune,6.0,M,Secondaire (Lycée ou collège),4.0
+MEN_244,Nguessek Tat,Minier,67.0,Acceptable,7,0.0,Aucune,5.0,F,Supérieur (université),3.0
+MEN_245,Sassa Mbersi,Non-minier,35.5,Acceptable,4,4.0,Urgence,3.0,M,Secondaire (Lycée ou collège),2.0
+MEN_246,Sassa Mbersi,Non-minier,29.5,Limite,4,22.0,Aucune,2.0,M,Ecole primaire incomplète,1.0
+MEN_247,Sassa Mbersi,Non-minier,35.0,Limite,3,9.0,Urgence,6.0,M,Secondaire (Lycée ou collège),2.0
+MEN_248,Sassa Mbersi,Non-minier,28.0,Limite,6,17.0,Urgence,2.0,F,Ecole primaire incomplète,2.0
+MEN_249,Sassa Mbersi,Non-minier,30.5,Limite,4,16.0,Crise,6.0,M,Secondaire (Lycée ou collège),2.0
+MEN_250,Sassa Mbersi,Non-minier,24.5,Limite,2,18.0,Stress,2.0,F,Secondaire (Lycée ou collège),2.0
+MEN_251,Sassa Mbersi,Non-minier,30.0,Limite,5,12.0,Urgence,7.0,F,Ecole primaire incomplète,2.0
+MEN_252,Sassa Mbersi,Non-minier,32.0,Limite,3,0.0,Aucune,8.0,M,Supérieur (université),3.0
+MEN_253,Sassa Mbersi,Non-minier,28.5,Limite,1,11.0,Crise,9.0,M,Secondaire (Lycée ou collège),2.0
+MEN_254,Sassa Mbersi,Non-minier,15.0,Pauvre,1,5.0,Crise,8.0,M,Ecole primaire incomplète,2.0
+MEN_255,Sassa Mbersi,Non-minier,24.0,Limite,1,7.0,Stress,6.0,M,Ecole primaire incomplète,2.0
+MEN_256,Sassa Mbersi,Non-minier,23.0,Limite,2,4.0,Urgence,3.0,M,Secondaire (Lycée ou collège),2.0
+MEN_257,Sassa Mbersi,Non-minier,25.5,Limite,4,11.0,Stress,4.0,M,Secondaire (Lycée ou collège),2.0
+MEN_258,Sassa Mbersi,Non-minier,27.0,Limite,5,9.0,Stress,8.0,M,Secondaire (Lycée ou collège),2.0
+MEN_259,Sassa Mbersi,Non-minier,35.5,Acceptable,4,12.0,Urgence,8.0,M,Secondaire (Lycée ou collège),1.0
+MEN_260,Sassa Mbersi,Non-minier,25.5,Limite,3,3.0,Urgence,6.0,M,Secondaire (Lycée ou collège),2.0
+MEN_261,Sassa Mbersi,Non-minier,36.0,Acceptable,1,13.0,Urgence,4.0,M,Peut lire et écrire,2.0
+MEN_262,Sassa Mbersi,Non-minier,21.0,Pauvre,2,5.0,Crise,9.0,M,Ecole primaire incomplète,2.0
+MEN_263,Sassa Mbersi,Non-minier,20.0,Pauvre,3,10.0,Stress,1.0,M,Non alphabétisé,2.0
+MEN_264,Sassa Mbersi,Non-minier,23.5,Limite,2,9.0,Urgence,1.0,M,Secondaire (Lycée ou collège),1.0
+MEN_265,Nguessek Tat,Minier,93.0,Acceptable,8,2.0,Aucune,5.0,M,Secondaire (Lycée ou collège),4.0
+MEN_266,Nguessek Tat,Minier,52.0,Acceptable,8,5.0,Aucune,2.0,F,Peut lire et écrire,4.0
+MEN_267,Nguessek Tat,Minier,85.0,Acceptable,8,3.0,Stress,15.0,M,Secondaire (Lycée ou collège),3.0
+MEN_268,Nguessek Tat,Minier,96.0,Acceptable,8,0.0,Aucune,6.0,M,Secondaire (Lycée ou collège),5.0
+MEN_269,Nguessek Tat,Minier,96.0,Acceptable,8,0.0,Aucune,8.0,F,Secondaire (Lycée ou collège),4.0
+MEN_270,Nguessek Tat,Minier,96.0,Acceptable,8,4.0,Aucune,5.0,F,Secondaire (Lycée ou collège),4.0
+MEN_271,Nguessek Tat,Minier,95.0,Acceptable,8,0.0,Aucune,7.0,M,Supérieur (université),4.0
+MEN_272,Sassa Mbersi,Non-minier,32.0,Limite,2,8.0,Crise,7.0,M,Secondaire (Lycée ou collège),2.0
+MEN_273,Sassa Mbersi,Non-minier,27.0,Limite,0,8.0,Stress,6.0,M,Secondaire (Lycée ou collège),2.0
+MEN_274,Sassa Mbersi,Non-minier,35.0,Limite,0,8.0,Urgence,9.0,M,Ecole primaire incomplète,2.0
+MEN_275,Sassa Mbersi,Non-minier,26.0,Limite,3,13.0,Urgence,4.0,M,Non alphabétisé,2.0
+MEN_276,Sassa Mbersi,Non-minier,48.0,Acceptable,0,8.0,Crise,8.0,F,Ecole primaire incomplète,2.0
+MEN_277,Sassa Mbersi,Non-minier,25.5,Limite,2,8.0,Urgence,6.0,F,Secondaire (Lycée ou collège),2.0
+MEN_278,Sassa Mbersi,Non-minier,26.0,Limite,3,2.0,Stress,1.0,F,Non alphabétisé,2.0
+MEN_279,Sassa Mbersi,Non-minier,30.0,Limite,5,12.0,Urgence,6.0,F,Secondaire (Lycée ou collège),2.0
+MEN_280,Sassa Mbersi,Non-minier,29.5,Limite,4,12.0,Stress,8.0,M,Secondaire (Lycée ou collège),2.0
+MEN_281,Sassa Mbersi,Non-minier,43.5,Acceptable,4,15.0,Urgence,7.0,F,Secondaire (Lycée ou collège),2.0
+MEN_282,Sassa Mbersi,Non-minier,26.5,Limite,3,8.0,Urgence,6.0,M,Secondaire (Lycée ou collège),2.0
+MEN_283,Sassa Mbersi,Non-minier,37.5,Acceptable,3,12.0,Crise,9.0,F,Ecole primaire incomplète,2.0
+MEN_284,Sassa Mbersi,Non-minier,20.5,Pauvre,3,6.0,Crise,3.0,M,Secondaire (Lycée ou collège),2.0
+MEN_285,Sassa Mbersi,Non-minier,19.5,Pauvre,3,11.0,Urgence,7.0,F,Non alphabétisé,2.0
+MEN_286,Sassa Mbersi,Non-minier,24.5,Limite,3,13.0,Urgence,4.0,F,Peut lire et écrire,2.0
+MEN_287,Sassa Mbersi,Non-minier,21.0,Pauvre,2,4.0,Urgence,4.0,F,Secondaire (Lycée ou collège),2.0
+MEN_288,Sassa Mbersi,Non-minier,29.0,Limite,1,8.0,Urgence,10.0,M,Secondaire (Lycée ou collège),2.0
+MEN_289,Sassa Mbersi,Non-minier,18.5,Pauvre,1,6.0,Urgence,4.0,F,Ecole primaire incomplète,2.0
+MEN_290,Sassa Mbersi,Non-minier,18.5,Pauvre,5,24.0,Stress,4.0,M,Secondaire (Lycée ou collège),2.0
+MEN_291,Sassa Mbersi,Non-minier,29.0,Limite,1,9.0,Stress,5.0,M,Secondaire (Lycée ou collège),2.0
+MEN_292,Sassa Mbersi,Non-minier,24.0,Limite,4,12.0,Urgence,5.0,M,Ecole primaire incomplète,2.0
+MEN_293,Sassa Mbersi,Non-minier,20.0,Pauvre,4,4.0,Stress,10.0,M,Secondaire (Lycée ou collège),2.0
+MEN_294,Sassa Mbersi,Non-minier,15.5,Pauvre,4,15.0,Urgence,7.0,M,Ecole primaire incomplète,1.0
+MEN_295,Sassa Mbersi,Non-minier,23.0,Limite,3,8.0,Stress,3.0,M,Ecole primaire complète,2.0
+MEN_296,Sassa Mbersi,Non-minier,18.5,Pauvre,2,13.0,Urgence,11.0,M,Secondaire (Lycée ou collège),2.0
+MEN_297,Sassa Mbersi,Non-minier,17.0,Pauvre,2,9.0,Urgence,5.0,M,Secondaire (Lycée ou collège),2.0
+MEN_298,Sassa Mbersi,Non-minier,32.5,Limite,3,8.0,Urgence,3.0,M,Ecole primaire incomplète,2.0
+MEN_299,Sassa Mbersi,Non-minier,22.5,Limite,4,8.0,Crise,3.0,M,Secondaire (Lycée ou collège),2.0
+MEN_300,Sassa Mbersi,Non-minier,33.5,Limite,1,8.0,Urgence,1.0,M,Ecole primaire complète,2.0
+MEN_301,Sassa Mbersi,Non-minier,27.5,Limite,4,9.0,Urgence,10.0,M,Secondaire (Lycée ou collège),1.0
+MEN_302,Sassa Mbersi,Non-minier,50.5,Acceptable,6,2.0,Stress,7.0,M,Non alphabétisé,3.0
+MEN_303,Sassa Mbersi,Non-minier,58.0,Acceptable,5,2.0,Stress,5.0,M,Peut lire et écrire,3.0
+MEN_304,Sassa Mbersi,Non-minier,54.5,Acceptable,6,2.0,Stress,3.0,M,Peut lire et écrire,3.0
+MEN_305,Sassa Mbersi,Non-minier,58.0,Acceptable,5,2.0,Stress,4.0,M,Ecole primaire complète,3.0
+MEN_306,Sassa Mbersi,Non-minier,72.5,Acceptable,6,1.0,Aucune,3.0,M,Non alphabétisé,3.0
+MEN_307,Sassa Mbersi,Non-minier,39.5,Acceptable,5,2.0,Aucune,1.0,M,Non alphabétisé,3.0
+MEN_308,Sassa Mbersi,Non-minier,54.0,Acceptable,6,2.0,Aucune,1.0,M,Non alphabétisé,3.0
+MEN_309,Sassa Mbersi,Non-minier,64.5,Acceptable,7,2.0,Stress,5.0,M,Peut lire et écrire,3.0
+MEN_310,Sassa Mbersi,Non-minier,67.5,Acceptable,6,2.0,Stress,1.0,M,Non alphabétisé,3.0
+MEN_311,Sassa Mbersi,Non-minier,52.0,Acceptable,7,1.0,Aucune,1.0,M,Ecole primaire complète,3.0
+MEN_312,Sassa Mbersi,Non-minier,62.0,Acceptable,7,2.0,Stress,2.0,M,Ecole primaire complète,3.0
+MEN_313,Sassa Mbersi,Non-minier,50.5,Acceptable,6,4.0,Urgence,4.0,M,Ecole primaire complète,3.0
+MEN_314,Sassa Mbersi,Non-minier,46.0,Acceptable,5,3.0,Stress,1.0,M,Ecole primaire complète,3.0
+MEN_315,Sassa Mbersi,Non-minier,42.0,Acceptable,6,2.0,Stress,5.0,M,Peut lire et écrire,3.0
+MEN_316,Sassa Mbersi,Non-minier,51.0,Acceptable,6,3.0,Aucune,7.0,M,Non alphabétisé,3.0
+MEN_317,Ngaouyanga,Minier,11.0,Pauvre,0,4.0,Aucune,9.0,F,Peut lire et écrire,3.0
+MEN_318,Ngaouyanga,Minier,5.5,Pauvre,0,3.0,Aucune,2.0,F,Ecole primaire complète,2.0
+MEN_319,Ngaouyanga,Minier,6.0,Pauvre,5,1.0,Aucune,8.0,F,Peut lire et écrire,1.0
+MEN_320,Ngaouyanga,Minier,9.5,Pauvre,4,1.0,Stress,30.0,M,Peut lire et écrire,3.0
+MEN_321,Ngaouyanga,Minier,2.0,Pauvre,0,9.0,Aucune,6.0,M,Peut lire et écrire,3.0
+MEN_322,Ngaouyanga,Minier,1.0,Pauvre,0,7.0,Aucune,6.0,M,Peut lire et écrire,3.0
+MEN_323,Ngaouyanga,Minier,3.0,Pauvre,2,3.0,Stress,9.0,F,Secondaire (Lycée ou collège),3.0
+MEN_324,Ngaouyanga,Minier,18.0,Pauvre,3,4.0,Aucune,9.0,F,Peut lire et écrire,2.0
+MEN_325,Ngaouyanga,Minier,7.0,Pauvre,3,3.0,Urgence,5.0,M,Ecole religieuse,0.0
+MEN_326,Ngaouyanga,Minier,0.0,Pauvre,0,1.0,Aucune,2.0,M,Peut lire et écrire,2.0
+MEN_327,Ngaouyanga,Minier,5.0,Pauvre,4,5.0,Aucune,5.0,M,Peut lire et écrire,4.0
+MEN_328,Ngaouyanga,Minier,9.0,Pauvre,3,1.0,Aucune,0.0,M,Peut lire et écrire,3.0
+MEN_329,Ngaouyanga,Minier,7.5,Pauvre,4,2.0,Crise,3.0,F,Peut lire et écrire,3.0
+MEN_330,Ngaouyanga,Minier,,,,,Aucune,1.0,F,Peut lire et écrire,
+MEN_331,Ngaouyanga,Minier,46.5,Acceptable,6,0.0,Aucune,6.0,F,Ecole primaire complète,3.0
+MEN_332,Ngaouyanga,Minier,40.5,Acceptable,6,1.0,Aucune,7.0,M,Alphabétisé en langue local,3.0
+MEN_333,Ngaouyanga,Minier,34.0,Limite,5,0.0,Aucune,11.0,M,Peut lire et écrire,3.0
+MEN_334,Sassa Mbersi,Non-minier,51.5,Acceptable,7,3.0,Stress,4.0,M,Ecole primaire complète,3.0
+MEN_335,Ngaouyanga,Minier,34.5,Limite,4,1.0,Aucune,8.0,M,Ecole primaire complète,3.0
+MEN_336,Sassa Mbersi,Non-minier,61.0,Acceptable,7,4.0,Stress,6.0,M,Non alphabétisé,3.0
+MEN_337,Ngaouyanga,Minier,48.0,Acceptable,7,0.0,Aucune,7.0,M,Secondaire (Lycée ou collège),3.0
+MEN_338,Ngaouyanga,Minier,25.5,Limite,6,0.0,Aucune,3.0,M,Ecole primaire complète,3.0
+MEN_339,Ngaouyanga,Minier,35.0,Limite,5,0.0,Aucune,6.0,M,Ecole primaire complète,3.0
+MEN_340,Ngaouyanga,Minier,52.5,Acceptable,7,0.0,Aucune,12.0,M,Ecole primaire incomplète,3.0
+MEN_341,Ngaouyanga,Minier,66.0,Acceptable,5,0.0,Aucune,1.0,M,Secondaire (Lycée ou collège),0.0
+MEN_342,Ngaouyanga,Minier,23.0,Limite,6,1.0,Stress,4.0,M,Peut lire et écrire,3.0
+MEN_343,Ngaouyanga,Minier,48.5,Acceptable,7,0.0,Aucune,6.0,M,Peut lire et écrire,3.0
+MEN_344,Ngaouyanga,Minier,35.5,Acceptable,4,0.0,Aucune,4.0,M,Peut lire et écrire,3.0
+MEN_345,Ngaouyanga,Minier,56.0,Acceptable,4,0.0,Aucune,6.0,M,Secondaire (Lycée ou collège),3.0
+MEN_346,Ngaouyanga,Minier,21.5,Limite,4,0.0,Aucune,5.0,M,Ecole primaire complète,3.0
+MEN_347,Ngaouyanga,Minier,22.5,Limite,5,0.0,Aucune,4.0,M,Ecole primaire complète,3.0
+MEN_348,Ngaouyanga,Minier,23.5,Limite,3,0.0,Aucune,6.0,F,Non alphabétisé,3.0
+MEN_349,Ngaouyanga,Minier,16.0,Pauvre,4,0.0,Aucune,2.0,M,Peut lire et écrire,0.0
+MEN_350,Ngaouyanga,Minier,51.5,Acceptable,6,0.0,Aucune,5.0,M,Peut lire et écrire,3.0
+MEN_351,Ngaouyanga,Minier,40.5,Acceptable,4,0.0,Aucune,2.0,M,Peut lire et écrire,3.0
+MEN_352,Ngaouyanga,Minier,39.0,Acceptable,7,0.0,Aucune,1.0,M,Ecole primaire complète,3.0
+MEN_353,Ngaouyanga,Minier,29.5,Limite,5,0.0,Aucune,2.0,M,Peut lire et écrire,3.0
+MEN_354,Ngaouyanga,Minier,25.0,Limite,6,0.0,Aucune,6.0,M,Peut lire et écrire,3.0
+MEN_355,Ngaouyanga,Minier,19.0,Pauvre,2,0.0,Aucune,6.0,M,Peut lire et écrire,2.0
+MEN_356,Ngaouyanga,Minier,11.0,Pauvre,3,3.0,Aucune,4.0,F,Peut lire et écrire,2.0
+MEN_357,Ngaouyanga,Minier,9.0,Pauvre,7,6.0,Crise,5.0,M,Peut lire et écrire,1.0
+MEN_358,Ngaouyanga,Minier,2.5,Pauvre,6,1.0,Aucune,5.0,M,Peut lire et écrire,2.0
+MEN_359,Ngaouyanga,Minier,12.0,Pauvre,5,3.0,Stress,3.0,F,Non alphabétisé,3.0
+MEN_360,Ngaouyanga,Minier,10.5,Pauvre,4,3.0,Aucune,4.0,M,Peut lire et écrire,2.0
+MEN_361,Ngaouyanga,Minier,7.0,Pauvre,7,1.0,Stress,5.0,M,Peut lire et écrire,2.0
+MEN_362,Ngaouyanga,Minier,6.0,Pauvre,3,7.0,Aucune,3.0,F,Peut lire et écrire,2.0
+MEN_363,Ngaouyanga,Minier,0.5,Pauvre,6,2.0,Crise,4.0,M,Peut lire et écrire,2.0
+MEN_364,Ngaouyanga,Minier,5.0,Pauvre,5,1.0,Aucune,2.0,M,Peut lire et écrire,4.0
+MEN_365,Ngaouyanga,Minier,10.0,Pauvre,4,2.0,Urgence,2.0,M,Peut lire et écrire,2.0
+MEN_366,Ngaouyanga,Minier,8.0,Pauvre,6,5.0,Crise,1.0,M,Peut lire et écrire,2.0
+MEN_367,Ngaouyanga,Minier,10.0,Pauvre,1,1.0,Crise,3.0,M,Peut lire et écrire,1.0
+MEN_368,Ngaouyanga,Minier,13.5,Pauvre,2,1.0,Stress,1.0,M,Peut lire et écrire,2.0
+MEN_369,Ngaouyanga,Minier,6.5,Pauvre,5,5.0,Aucune,3.0,M,Peut lire et écrire,3.0
+MEN_370,Ngaouyanga,Minier,10.0,Pauvre,6,3.0,Aucune,3.0,M,Peut lire et écrire,2.0
+MEN_371,Ngaouyanga,Minier,16.5,Pauvre,1,3.0,Aucune,4.0,M,Peut lire et écrire,2.0
+MEN_372,Ngaouyanga,Minier,6.5,Pauvre,4,4.0,Aucune,1.0,M,Peut lire et écrire,2.0
+MEN_373,Ngaouyanga,Minier,,,,,Aucune,5.0,F,Peut lire et écrire,
+MEN_374,Ngaouyanga,Minier,10.0,Pauvre,1,4.0,Urgence,4.0,M,Peut lire et écrire,3.0
+MEN_375,Ngaouyanga,Minier,10.5,Pauvre,6,6.0,Crise,3.0,F,Peut lire et écrire,3.0
+MEN_376,Ngaouyanga,Minier,14.0,Pauvre,5,0.0,Stress,2.0,F,Non alphabétisé,3.0
+MEN_377,Ngaouyanga,Minier,10.0,Pauvre,5,4.0,Stress,11.0,F,Peut lire et écrire,2.0
+MEN_378,Ngaouyanga,Minier,11.5,Pauvre,0,7.0,Aucune,20.0,M,Secondaire (Lycée ou collège),3.0
+MEN_379,Ngaouyanga,Minier,10.5,Pauvre,6,6.0,Aucune,3.0,F,Peut lire et écrire,1.0
+MEN_380,Ngaouyanga,Minier,15.5,Pauvre,8,4.0,Aucune,12.0,M,Peut lire et écrire,2.0
+MEN_381,Ngaouyanga,Minier,15.5,Pauvre,8,7.0,Aucune,4.0,M,Peut lire et écrire,2.0
+MEN_382,Ngaouyanga,Minier,15.0,Pauvre,6,1.0,Aucune,9.0,M,Peut lire et écrire,2.0
+MEN_383,Ngaouyanga,Minier,15.0,Pauvre,8,2.0,Stress,1.0,M,Peut lire et écrire,1.0
+MEN_384,Ngaouyanga,Minier,11.0,Pauvre,5,1.0,Stress,6.0,M,Peut lire et écrire,2.0
+MEN_385,Ngaouyanga,Minier,15.5,Pauvre,4,1.0,Aucune,3.0,M,Peut lire et écrire,3.0
+MEN_386,Ngaouyanga,Minier,27.0,Limite,8,5.0,Stress,6.0,F,Peut lire et écrire,2.0
+MEN_387,Ngaouyanga,Minier,10.0,Pauvre,7,6.0,Aucune,1.0,F,Peut lire et écrire,1.0
+MEN_388,Ngaouyanga,Minier,12.5,Pauvre,7,2.0,Aucune,2.0,M,Peut lire et écrire,2.0
+MEN_389,Ngaouyanga,Minier,21.0,Pauvre,3,0.0,Aucune,8.0,M,Peut lire et écrire,3.0
+MEN_390,Ngaouyanga,Minier,28.5,Limite,6,0.0,Aucune,5.0,M,Peut lire et écrire,3.0
+MEN_391,Ngaouyanga,Minier,21.5,Limite,6,0.0,Aucune,10.0,M,Ecole primaire complète,3.0
+MEN_392,Ngaouyanga,Minier,38.5,Acceptable,7,0.0,Aucune,1.0,M,Ecole primaire complète,3.0
+MEN_393,Ngaouyanga,Minier,27.0,Limite,7,0.0,Aucune,6.0,M,Ecole primaire complète,3.0
+MEN_394,Ngaouyanga,Minier,20.0,Pauvre,6,0.0,Aucune,6.0,M,Peut lire et écrire,3.0
+MEN_395,Ngaouyanga,Minier,32.0,Limite,6,0.0,Aucune,4.0,M,Peut lire et écrire,3.0
+MEN_396,Ngaouyanga,Minier,26.5,Limite,7,0.0,Aucune,5.0,F,Ecole primaire complète,3.0
+MEN_397,Ngaouyanga,Minier,41.5,Acceptable,8,0.0,Aucune,5.0,M,Peut lire et écrire,3.0
+MEN_398,Ngaouyanga,Minier,48.5,Acceptable,7,0.0,Aucune,7.0,M,Ecole primaire complète,3.0
+MEN_399,Ngaouyanga,Minier,31.5,Limite,3,0.0,Aucune,4.0,M,Peut lire et écrire,3.0
+MEN_400,Ngaouyanga,Minier,27.5,Limite,7,0.0,Aucune,7.0,M,Peut lire et écrire,3.0
+MEN_401,Ngaouyanga,Minier,23.5,Limite,3,0.0,Aucune,9.0,M,Peut lire et écrire,3.0
+MEN_402,Ngaouyanga,Minier,45.0,Acceptable,7,0.0,Aucune,4.0,F,Ecole primaire complète,3.0
+MEN_403,Ngaouyanga,Minier,49.0,Acceptable,6,0.0,Aucune,11.0,M,Secondaire (Lycée ou collège),3.0
+MEN_404,Ngaouyanga,Minier,48.0,Acceptable,5,0.0,Aucune,7.0,M,Ecole primaire complète,3.0
+MEN_405,Ngaouyanga,Minier,45.5,Acceptable,6,0.0,Aucune,6.0,M,Supérieur (université),3.0
+MEN_406,Ngaouyanga,Minier,15.0,Pauvre,7,2.0,Aucune,3.0,F,Peut lire et écrire,1.0
+MEN_407,Ngaouyanga,Minier,27.0,Limite,6,6.0,Aucune,8.0,M,Ne sait pas,2.0
+MEN_408,Ngaouyanga,Minier,27.5,Limite,8,1.0,Stress,3.0,M,Peut lire et écrire,3.0
+MEN_409,Ngaouyanga,Minier,15.5,Pauvre,7,8.0,Stress,5.0,M,Peut lire et écrire,2.0
+MEN_410,Ngaouyanga,Minier,11.5,Pauvre,8,5.0,Aucune,3.0,F,Peut lire et écrire,2.0
+MEN_411,Ngaouyanga,Minier,10.0,Pauvre,7,4.0,Aucune,3.0,F,Peut lire et écrire,2.0
+MEN_412,Ngaouyanga,Minier,23.0,Limite,8,14.0,Stress,8.0,M,Ecole primaire complète,2.0
+MEN_413,Ngaouyanga,Minier,16.0,Pauvre,7,3.0,Crise,3.0,M,Peut lire et écrire,3.0
+MEN_414,Ngaouyanga,Minier,16.0,Pauvre,8,2.0,Stress,2.0,M,Peut lire et écrire,2.0
+MEN_415,Ngaouyanga,Minier,15.5,Pauvre,7,6.0,Stress,5.0,M,Peut lire et écrire,2.0
+MEN_416,Ngaouyanga,Minier,15.5,Pauvre,8,5.0,Aucune,2.0,M,Peut lire et écrire,2.0
+MEN_417,Nguessek Tat,Minier,65.0,Acceptable,4,1.0,Aucune,15.0,M,Ecole primaire complète,3.0
+MEN_418,Nguessek Tat,Minier,88.0,Acceptable,3,0.0,Aucune,1.0,M,Alphabétisé en langue local,3.0
+MEN_419,Nguessek Tat,Minier,32.0,Limite,2,8.0,Urgence,11.0,M,Secondaire (Lycée ou collège),3.0
+MEN_420,Nguessek Tat,Minier,56.5,Acceptable,2,0.0,Aucune,7.0,M,Ecole primaire incomplète,2.0
+MEN_421,Nguessek Tat,Minier,64.0,Acceptable,4,0.0,Aucune,3.0,F,Ecole primaire incomplète,2.0
+MEN_422,Nguessek Tat,Minier,72.0,Acceptable,4,0.0,Aucune,6.0,M,Non alphabétisé,3.0
+MEN_423,Nguessek Tat,Minier,65.5,Acceptable,3,0.0,Aucune,5.0,M,Ecole primaire incomplète,3.0
+MEN_424,Nguessek Tat,Minier,63.5,Acceptable,5,0.0,Aucune,15.0,M,Ecole primaire complète,2.0
+MEN_425,Ngaouyanga,Minier,22.5,Limite,2,0.0,Aucune,8.0,M,Peut lire et écrire,3.0
+MEN_426,Ngaouyanga,Minier,49.0,Acceptable,6,0.0,Aucune,6.0,M,Ecole primaire complète,3.0
+MEN_427,Ngaouyanga,Minier,46.5,Acceptable,7,0.0,Aucune,4.0,M,Supérieur (université),3.0
+MEN_428,Ngaouyanga,Minier,45.0,Acceptable,5,0.0,Aucune,8.0,M,Alphabétisé en langue local,3.0
+MEN_429,Ngaouyanga,Minier,31.0,Limite,3,0.0,Aucune,4.0,M,Ecole primaire complète,3.0
+MEN_430,Ngaouyanga,Minier,46.0,Acceptable,4,0.0,Aucune,5.0,M,Peut lire et écrire,3.0
+MEN_431,Ngaouyanga,Minier,26.5,Limite,5,0.0,Aucune,7.0,M,Ecole primaire complète,3.0
+MEN_432,Ngaouyanga,Minier,45.5,Acceptable,5,0.0,Aucune,5.0,M,Peut lire et écrire,3.0
+MEN_433,Ngaouyanga,Minier,52.0,Acceptable,7,0.0,Aucune,6.0,M,Ecole primaire complète,3.0
+MEN_434,Ngaouyanga,Minier,38.0,Acceptable,7,0.0,Aucune,5.0,F,Peut lire et écrire,3.0
+MEN_435,Ngaouyanga,Minier,59.0,Acceptable,7,0.0,Aucune,5.0,M,Ecole primaire complète,3.0
+MEN_436,Ngaouyanga,Minier,30.5,Limite,6,0.0,Aucune,4.0,M,Peut lire et écrire,3.0
+MEN_437,Ngaouyanga,Minier,59.0,Acceptable,6,0.0,Aucune,10.0,M,Peut lire et écrire,3.0
+MEN_438,Ngaouyanga,Minier,58.0,Acceptable,7,0.0,Aucune,6.0,M,Peut lire et écrire,3.0
+MEN_439,Ngaouyanga,Minier,54.5,Acceptable,6,0.0,Aucune,1.0,M,Ecole primaire complète,3.0
+MEN_440,Ngaouyanga,Minier,71.5,Acceptable,8,0.0,Aucune,12.0,M,Peut lire et écrire,3.0
+MEN_441,Ngaouyanga,Minier,11.0,Pauvre,5,5.0,Stress,1.0,M,Peut lire et écrire,2.0
+MEN_442,Ngaouyanga,Minier,6.5,Pauvre,8,7.0,Aucune,3.0,M,Peut lire et écrire,2.0
+MEN_443,Ngaouyanga,Minier,14.5,Pauvre,4,4.0,Aucune,5.0,F,Peut lire et écrire,2.0
+MEN_444,Ngaouyanga,Minier,7.5,Pauvre,5,1.0,Aucune,1.0,M,Non alphabétisé,2.0
+MEN_445,Ngaouyanga,Minier,16.0,Pauvre,8,6.0,Aucune,2.0,F,Peut lire et écrire,2.0
+MEN_446,Ngaouyanga,Minier,10.5,Pauvre,3,6.0,Aucune,6.0,M,Peut lire et écrire,2.0
+MEN_447,Ngaouyanga,Minier,28.0,Limite,8,9.0,Stress,3.0,F,Peut lire et écrire,2.0
+MEN_448,Ngaouyanga,Minier,16.0,Pauvre,7,3.0,Aucune,5.0,M,Peut lire et écrire,2.0
+MEN_449,Ngaouyanga,Minier,15.5,Pauvre,7,4.0,Crise,1.0,M,Peut lire et écrire,3.0
+MEN_450,Nguessek Tat,Minier,53.0,Acceptable,4,0.0,Aucune,5.0,M,Ecole primaire complète,3.0
+MEN_451,Nguessek Tat,Minier,59.5,Acceptable,7,6.0,Aucune,6.0,M,Ecole primaire complète,3.0
+MEN_452,Nguessek Tat,Minier,70.0,Acceptable,7,0.0,Aucune,5.0,M,Secondaire (Lycée ou collège),3.0
+MEN_453,Nguessek Tat,Minier,59.5,Acceptable,8,12.0,Aucune,9.0,M,Secondaire (Lycée ou collège),2.0
+MEN_454,Nguessek Tat,Minier,82.0,Acceptable,5,0.0,Stress,22.0,M,Secondaire (Lycée ou collège),3.0
+MEN_455,Nguessek Tat,Minier,33.0,Limite,3,0.0,Aucune,6.0,M,Secondaire (Lycée ou collège),2.0
+MEN_456,Nguessek Tat,Minier,63.5,Acceptable,2,26.0,Urgence,6.0,F,Non alphabétisé,2.0
+MEN_457,Nguessek Tat,Minier,53.0,Acceptable,4,22.0,Stress,8.0,M,Ecole primaire complète,2.0
+MEN_458,Nguessek Tat,Minier,39.0,Acceptable,6,5.0,Urgence,2.0,M,Ecole primaire complète,2.0
+MEN_459,Nguessek Tat,Minier,29.5,Limite,4,13.0,Aucune,7.0,M,Ecole primaire complète,2.0
+MEN_460,Nguessek Tat,Minier,36.0,Acceptable,5,20.0,Urgence,6.0,M,Secondaire (Lycée ou collège),3.0
+MEN_461,Nguessek Tat,Minier,51.5,Acceptable,3,28.0,Aucune,5.0,F,Non alphabétisé,3.0
+MEN_462,Nguessek Tat,Minier,39.5,Acceptable,4,9.0,Aucune,7.0,M,Secondaire (Lycée ou collège),3.0
+MEN_463,Nguessek Tat,Minier,41.0,Acceptable,3,7.0,Stress,9.0,M,Secondaire (Lycée ou collège),2.0
+MEN_464,Nguessek Tat,Minier,47.0,Acceptable,4,0.0,Aucune,2.0,M,Non alphabétisé,3.0
+MEN_465,Nguessek Tat,Minier,22.5,Limite,5,1.0,Aucune,5.0,M,Secondaire (Lycée ou collège),3.0
+MEN_466,Nguessek Tat,Minier,56.5,Acceptable,3,1.0,Aucune,6.0,M,Ecole primaire complète,2.0
+MEN_467,Nguessek Tat,Minier,20.0,Pauvre,4,16.0,Aucune,6.0,M,Secondaire (Lycée ou collège),2.0
+MEN_468,Nguessek Tat,Minier,30.0,Limite,4,2.0,Urgence,7.0,M,Ecole primaire complète,2.0
+MEN_469,Nguessek Tat,Minier,26.0,Limite,4,0.0,Aucune,6.0,M,Ecole primaire complète,3.0
+MEN_470,Nguessek Tat,Minier,48.0,Acceptable,5,0.0,Aucune,4.0,M,Secondaire (Lycée ou collège),3.0
+MEN_471,Nguessek Tat,Minier,58.5,Acceptable,4,4.0,Aucune,8.0,M,Ecole primaire complète,2.0
+MEN_472,Nguessek Tat,Minier,45.0,Acceptable,3,1.0,Stress,8.0,M,Ecole primaire incomplète,3.0
+MEN_473,Nguessek Tat,Minier,25.5,Limite,6,0.0,Stress,6.0,M,Ecole primaire complète,3.0
+MEN_474,Nguessek Tat,Minier,34.5,Limite,4,3.0,Aucune,4.0,M,Secondaire (Lycée ou collège),2.0
+MEN_475,Nguessek Tat,Minier,47.0,Acceptable,3,10.0,Aucune,5.0,M,Secondaire (Lycée ou collège),3.0
+MEN_476,Nguessek Tat,Minier,24.5,Limite,5,0.0,Aucune,6.0,M,Secondaire (Lycée ou collège),3.0
+MEN_477,Nguessek Tat,Minier,29.5,Limite,5,2.0,Aucune,4.0,M,Ecole primaire complète,2.0
+MEN_478,Nguessek Tat,Minier,50.5,Acceptable,4,0.0,Aucune,6.0,M,Secondaire (Lycée ou collège),3.0
+MEN_479,Nguessek Tat,Minier,14.5,Pauvre,3,0.0,Aucune,4.0,M,Secondaire (Lycée ou collège),3.0
+MEN_480,Nguessek Tat,Minier,43.0,Acceptable,4,13.0,Aucune,6.0,M,Ecole primaire complète,3.0
+MEN_481,Nguessek Tat,Minier,20.5,Pauvre,6,0.0,Aucune,2.0,M,Ecole primaire incomplète,3.0
+MEN_482,Nguessek Tat,Minier,31.5,Limite,3,0.0,Aucune,8.0,M,Ecole primaire complète,2.0
+MEN_483,Nguessek Tat,Minier,41.5,Acceptable,5,0.0,Aucune,2.0,M,Ecole primaire complète,3.0
+MEN_484,Nguessek Tat,Minier,31.0,Limite,3,0.0,Aucune,6.0,M,Secondaire (Lycée ou collège),3.0
+MEN_485,Nguessek Tat,Minier,20.5,Pauvre,5,0.0,Aucune,6.0,M,Ecole primaire complète,2.0

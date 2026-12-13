@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: >-
+  Sécurité alimentaire et exploitation minière artisanale,
+  arrondissement de Mbé, Cameroun
+message: >-
+  Si vous utilisez ce jeu de données, merci de le citer
+  à l'aide des métadonnées ci-dessous.
+type: dataset
+authors:
+  - family-names: Djedou Missa
+    given-names: Diane
+  - family-names: Saynbe
+    given-names: Mo Ringbe
+abstract: >-
+  Jeu de données d'enquête auprès de 485 ménages dans quatre
+  villages de l'arrondissement de Mbé (Adamaoua, Cameroun),
+  collecté en 2026, comparant la sécurité alimentaire des
+  ménages entre villages miniers et non-miniers. Comprend des
+  variables socio-démographiques, agricoles et économiques,
+  ainsi que les indicateurs standardisés SCA, SDA-8, rCSI et LCS.
+keywords:
+  - exploitation minière artisanale
+  - sécurité alimentaire
+  - ménage
+  - Adamaoua
+  - Cameroun
+  - données ouvertes
+license: CC-BY-4.0
+date-released: 2026-11-22
+version: "1.0"
+# doi: "10.xxxx/zenodo.xxxxxxx"   # À compléter après connexion à Zenodo
