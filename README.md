@@ -63,12 +63,6 @@ python scripts/models.py
 python scripts/robustness.py
 ```
 
-## 📝 Comment citer
-
-Voir `CITATION.cff`. Citation suggérée :
-
-> DJEDOU MISSA, D. & SAYNBE, M. R. (2026). *Sécurité alimentaire et exploitation minière artisanale, arrondissement de Mbé, Cameroun* [Jeu de données]. GitHub. [DOI à compléter]
-
 
 
 ## 📄 Licence
